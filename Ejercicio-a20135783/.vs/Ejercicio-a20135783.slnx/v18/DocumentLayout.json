@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\Tecnologia\\Practica8\\Ejercicio-a20135783\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6060E6A-7AEA-4D3A-A3DE-84B9AA00DBAB}|Ejercicio-a20135783\\Ejercicio-a20135783.csproj|c:\\users\\user\\documents\\tecnologia\\practica8\\ejercicio-a20135783\\ejercicio-a20135783\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6060E6A-7AEA-4D3A-A3DE-84B9AA00DBAB}|Ejercicio-a20135783\\Ejercicio-a20135783.csproj|solutionrelative:ejercicio-a20135783\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6060E6A-7AEA-4D3A-A3DE-84B9AA00DBAB}|Ejercicio-a20135783\\Ejercicio-a20135783.csproj|c:\\users\\user\\documents\\tecnologia\\practica8\\ejercicio-a20135783\\ejercicio-a20135783\\ejemploa.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D6060E6A-7AEA-4D3A-A3DE-84B9AA00DBAB}|Ejercicio-a20135783\\Ejercicio-a20135783.csproj|solutionrelative:ejercicio-a20135783\\ejemploa.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Tecnologia\\Practica8\\Ejercicio-a20135783\\Ejercicio-a20135783\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Ejercicio-a20135783\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\Tecnologia\\Practica8\\Ejercicio-a20135783\\Ejercicio-a20135783\\App.xaml.cs",
+              "RelativeToolTip": "Ejercicio-a20135783\\App.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T16:45:33.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ejemploa.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\Tecnologia\\Practica8\\Ejercicio-a20135783\\Ejercicio-a20135783\\Ejemploa.xaml",
+              "RelativeDocumentMoniker": "Ejercicio-a20135783\\Ejemploa.xaml",
+              "ToolTip": "C:\\Users\\User\\Documents\\Tecnologia\\Practica8\\Ejercicio-a20135783\\Ejercicio-a20135783\\Ejemploa.xaml",
+              "RelativeToolTip": "Ejercicio-a20135783\\Ejemploa.xaml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-15T16:44:21.539Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

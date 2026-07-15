@@ -1,0 +1,13 @@
+# Ignorar archivos de configuración del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Ignorar carpetas de dependencias (por ejemplo, de Node.js)
+node_modules/
+
+# Ignorar archivos con contraseñas o claves privadas
+.env
+secretos.txt
+
+# Ignorar archivos temporales o de registro (logs)
+*.log

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Analisis_de_resultado1_20135783.absolute"
+             Title="absolute">
+    <AbsoluteLayout HorizontalOptions="FillAndExpand" VerticalOptions="FillAndExpand">
+
+        <Label Text="Mi Título"
+           FontSize="24"
+           AbsoluteLayout.LayoutBounds="0.5, 0.1, 1, 0.1"
+           AbsoluteLayout.LayoutFlags="All"
+           HorizontalTextAlignment="Center" />
+
+        <Image Source="images.jpg"
+           AbsoluteLayout.LayoutBounds="0.5, 0.3, 0.3, 0.15"
+           AbsoluteLayout.LayoutFlags="All" />
+
+        <Button Text="Botón Uno"
+            AbsoluteLayout.LayoutBounds="0.5, 0.5, 0.6, 0.1"
+            AbsoluteLayout.LayoutFlags="All" />
+
+        <Button Text="Botón Dos"
+            AbsoluteLayout.LayoutBounds="0.5, 0.7, 0.6, 0.1"
+            AbsoluteLayout.LayoutFlags="All" />
+
+        <Button Text="Botón Tres"
+            AbsoluteLayout.LayoutBounds="0.5, 0.9, 0.6, 0.1"
+            AbsoluteLayout.LayoutFlags="All" />
+
+    </AbsoluteLayout>
+</ContentPage>
